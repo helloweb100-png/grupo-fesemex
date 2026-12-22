@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Grupo FESEMEX | Ferretería y servicios de construcción en Jesús María, Aguascalientes</title>
+<meta name="description" content="Ferretería con más de 10,000 productos y servicios de construcción, remodelación y mantenimiento: fontanería, electricidad, impermeabilización, tablaroca y más en Aguascalientes. Cotiza por WhatsApp.">
+<meta name="theme-color" content="#070707">
+<link rel="canonical" href="/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Grupo FESEMEX">
+<meta property="og:title" content="Grupo FESEMEX | Tu obra, de punta a punta, en un solo lugar">
+<meta property="og:description" content="Ferretería con más de 10,000 productos y equipo de construcción, remodelación y mantenimiento en Jesús María, Aguascalientes.">
+<meta property="og:image" content="assets/img/001-whatsapp-image-20261221-025459.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Grupo FESEMEX | Ferretería y servicios de construcción">
+<meta name="twitter:description" content="Confianza en un solo lugar. Ferretería, construcción, remodelación y mantenimiento en Aguascalientes.">
+<meta name="twitter:image" content="assets/img/001-whatsapp-image-20261221-025459.jpg">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=IBM+Plex+Mono:wght@500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="styles.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
+<script defer src="script.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["HardwareStore", "GeneralContractor"],
+  "name": "Grupo FESEMEX",
+  "description": "Ferretería con más de 10,000 productos activos y servicios integrales de construcción, remodelación y mantenimiento para los sectores residencial, comercial, hotelero e industrial.",
+  "image": "assets/img/001-whatsapp-image-20261221-025459.jpg",
+  "logo": "assets/logo.png",
+  "telephone": "+524492584106",
+  "email": "grupofesemex@gmail.com",
+  "slogan": "Confianza en un solo lugar",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Av. Paseo de los Chicahuales 412-A, Col. Deportiva",
+    "addressLocality": "Jesús María",
+    "addressRegion": "Aguascalientes",
+    "addressCountry": "MX"
+  },
+  "areaServed": { "@type": "AdministrativeArea", "name": "Aguascalientes" }
+}
+</script>
+</head>
+<body>
+
+<!-- ============ CARGADOR ============ -->
+<div id="loader" role="status" aria-label="Cargando Grupo FESEMEX">
+  <div class="loader__half loader__half--t"></div>
+  <div class="loader__half loader__half--b"></div>
+  <div class="loader__center">
+    <div class="loader__ring">
+      <svg viewBox="0 0 120 120" aria-hidden="true">
+        <circle class="loader__track" cx="60" cy="60" r="54"/>
+        <circle class="loader__arc" id="loaderArc" cx="60" cy="60" r="54" pathLength="100"/>
+      </svg>
+      <img src="assets/logo.png" alt="" width="96" height="96">
+    </div>
+    <p class="loader__count"><span id="loaderNum">00</span>%</p>
+    <p class="loader__stage" id="loaderStage">Trazando el plano</p>
+  </div>
+</div>
+
+<!-- ============ HEADER ============ -->
+<header class="hdr" id="hdr">
+  <div class="hdr__bar">
+    <a class="hdr__brand" href="#inicio" aria-label="Grupo FESEMEX, ir al inicio">
+      <img src="assets/logo.png" alt="Logotipo de Grupo FESEMEX" width="44" height="44">
+      <span>GRUPO <b>FESEMEX</b></span>
+    </a>
+    <nav class="hdr__nav" aria-label="Principal">
+      <a href="#sectores">Sectores</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#ferreteria">Ferretería</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="btn btn--sm hdr__cta js-wa" data-msg="Hola FESEMEX, quiero hablar de mi obra." href="#contacto"><span>Hablemos de mi obra</span></a>
+    <button class="hdr__burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  </div>
+  <div class="hdr__progress" aria-hidden="true"><i id="progress"></i></div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu__panel">
+    <nav aria-label="Menú móvil">
+      <a href="#sectores" style="--i:0">Sectores</a>
+      <a href="#servicios" style="--i:1">Servicios</a>
+      <a href="#ferreteria" style="--i:2">Ferretería</a>
+      <a href="#proceso" style="--i:3">Proceso</a>
+      <a href="#proyectos" style="--i:4">Proyectos</a>
+      <a href="#contacto" style="--i:5">Contacto</a>
+    </nav>
+    <a class="btn js-wa" data-msg="Hola FESEMEX, quiero hablar de mi obra." href="#contacto"><span>Hablemos de mi obra · 449 258 4106</span></a>
+  </div>
+</div>
+
+<div id="root">
+<main>
+
+<!-- ============ S1 HERO ============ -->
+<section class="hero" id="inicio" aria-labelledby="h1">
+  <div class="hero__bg" aria-hidden="true">
+    <div class="hero__grid"></div>
+    <div class="hero__beam hero__beam--a"></div>
+    <div class="hero__beam hero__beam--b"></div>
+    <div class="hero__floor"></div>
+    <canvas id="sparks"></canvas>
+  </div>
+
+  <div class="wrap hero__inner">
+    <div class="hero__vis">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <svg class="hero__ring hero__ring--1" viewBox="0 0 400 400" aria-hidden="true">
+        <defs><path id="ringPathA" d="M200,200 m-185,0 a185,185 0 1,1 370,0 a185,185 0 1,1 -370,0"/></defs>
+        <text><textPath href="#ringPathA">GRUPO FESEMEX · CONSTRUCCIÓN · REMODELACIÓN · MANTENIMIENTO · FERRETERÍA · GRUPO FESEMEX · CONSTRUCCIÓN · REMODELACIÓN ·</textPath></text>
+      </svg>
+      <svg class="hero__ring hero__ring--2" viewBox="0 0 400 400" aria-hidden="true">
+        <defs><path id="ringPathB" d="M200,200 m-185,0 a185,185 0 1,1 370,0 a185,185 0 1,1 -370,0"/></defs>
+        <text><textPath href="#ringPathB">MANTENIMIENTO · FERRETERÍA · GRUPO FESEMEX · CONSTRUCCIÓN · REMODELACIÓN · MANTENIMIENTO · FERRETERÍA · GRUPO FESEMEX ·</textPath></text>
+      </svg>
+      <div class="insignia" id="insignia">
+        <div class="insignia__float">
+          <div class="insignia__tilt" id="insigniaTilt">
+            <img src="assets/insignia.png" alt="Insignia de Grupo FESEMEX: casco amarillo y emblema negro y oro" width="520" height="520" fetchpriority="high">
+            <span class="insignia__shine" aria-hidden="true"></span>
+          </div>
+        </div>
+      </div>
+      <div class="htag htag--1" aria-hidden="true"><i></i>Industrial</div>
+      <div class="htag htag--2" aria-hidden="true"><i></i>Comercial</div>
+      <div class="htag htag--3" aria-hidden="true"><i></i>Residencial</div>
+    </div>
+
+    <div class="hero__txt">
+      <p class="eyebrow">Grupo FESEMEX · Jesús María, Aguascalientes</p>
+      <h1 id="h1" class="h1">
+        <span class="hl"><span class="w"><span class="wi">Tu</span></span> <span class="w"><span class="wi">obra,</span></span> <span class="w"><span class="wi">de</span></span></span>
+        <span class="hl"><span class="w"><span class="wi">punta</span></span> <span class="w"><span class="wi">a</span></span> <span class="w"><span class="wi">punta.</span></span></span>
+        <span class="hl gold"><span class="w"><span class="wi">En</span></span> <span class="w"><span class="wi">un</span></span> <span class="w"><span class="wi">solo</span></span> <span class="w"><span class="wi">lugar.</span></span></span>
+      </h1>
+      <p class="hero__lead">Ferretería con más de 10,000 productos activos y un equipo de construcción, remodelación y mantenimiento para tu casa, tu local o tu planta industrial.</p>
+      <p class="hero__rot"><span>Hoy resolvemos:</span> <b class="rot" id="rot" aria-live="off"><em>Fontanería</em></b></p>
+      <div class="hero__cta">
+        <a class="btn js-wa" data-msg="Hola FESEMEX, quiero cotizar una obra o servicio." href="#contacto"><span>Quiero mi cotización</span></a>
+        <a class="btn btn--ghost" href="#servicios"><span>Ver qué hacemos ↓</span></a>
+      </div>
+      <a class="chip-wa js-wa" data-msg="Hola FESEMEX, quiero cotizar una obra o servicio." href="#contacto">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.8-.1 1.4Z"/></svg>
+        <span>449 258 4106</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="mq" aria-hidden="true">
+    <div class="mq__row mq__row--out" data-dir="-1">
+      <div class="mq__track">
+        <span class="mq__set">FONTANERÍA — ELECTRICIDAD — IMPERMEABILIZACIÓN — TABLAROCA — PINTURA — MINISPLIT — ACERO INOXIDABLE — HERRERÍA — </span>
+        <span class="mq__set">FONTANERÍA — ELECTRICIDAD — IMPERMEABILIZACIÓN — TABLAROCA — PINTURA — MINISPLIT — ACERO INOXIDABLE — HERRERÍA — </span>
+      </div>
+    </div>
+    <div class="mq__row mq__row--chrome" data-dir="1">
+      <div class="mq__track">
+        <span class="mq__set">FERRETERÍA · CONSTRUCCIÓN · REMODELACIÓN · MANTENIMIENTO · FERRETERÍA · CONSTRUCCIÓN · REMODELACIÓN · MANTENIMIENTO · </span>
+        <span class="mq__set">FERRETERÍA · CONSTRUCCIÓN · REMODELACIÓN · MANTENIMIENTO · FERRETERÍA · CONSTRUCCIÓN · REMODELACIÓN · MANTENIMIENTO · </span>
+      </div>
+    </div>
+  </div>
+  <div class="scrollhint" aria-hidden="true"><span>Scroll</span><i></i></div>
+</section>
+
+<!-- ============ S2 MANIFIESTO ============ -->
+<section class="manifest" id="nosotros" aria-labelledby="manifiesto-t">
+  <div class="manifest__sticky">
+    <div class="manifest__grid" aria-hidden="true"></div>
+    <div class="wrap manifest__in">
+      <p class="eyebrow">Quiénes somos · Plano rev. A</p>
+      <h2 class="manifest__text" id="manifiesto-t">
+        <span class="w">Confianza</span> <span class="w">en</span> <span class="w g">un</span> <span class="w g">solo</span> <span class="w g">lugar.</span>
+        <span class="w">Soluciones</span> <span class="w g">integrales</span> <span class="w">para</span> <span class="w">satisfacer</span> <span class="w">las</span> <span class="w">necesidades</span> <span class="w">de</span> <span class="w">nuestros</span> <span class="w">clientes.</span>
+      </h2>
+      <div class="manifest__extra">
+        <p class="tags"><span>Diseño</span><i>—</i><span>Fabricación</span><i>—</i><span>Instalación</span></p>
+        <ul class="board">
+          <li><b class="roller" data-v="10000" data-suf="+" aria-label="Más de 10,000">10,000+</b><span>productos activos en ferretería</span></li>
+          <li><b class="roller" data-v="18" aria-label="18">18</b><span>servicios en un solo lugar</span></li>
+          <li><b class="roller" data-v="4" aria-label="4">4</b><span>sectores: residencial, comercial, hotelero e industrial</span></li>
+          <li><b class="roller" data-v="1" aria-label="1">1</b><span>solo equipo que te atiende</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S3 SECTORES ============ -->
+<section class="sect" id="sectores" aria-labelledby="sect-t">
+  <div class="open" id="open">
+    <div class="open__sticky">
+      <div class="open__frame" id="openFrame">
+        <div class="open__img"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Cuadrilla de obra con casco trabajando en una losa con varilla" loading="lazy" width="1600" height="1067"></div>
+        <div class="open__veil"></div>
+        <div class="open__tint"></div>
+      </div>
+      <div class="open__txt wrap">
+        <h2 id="sect-t" class="open__h2"><span class="ow">Casa.</span> <span class="ow">Negocio.</span> <span class="ow">Industria.</span></h2>
+        <p class="open__p ow">Un equipo que se adapta a cada obra.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="panels" id="panels">
+    <article class="panel is-active" tabindex="0" aria-label="Industrial">
+      <div class="panel__img"><img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Cuadrilla de obra sobre una losa con varilla vista desde arriba" loading="lazy" width="1600" height="1067"></div>
+      <div class="panel__ov"></div>
+      <div class="panel__body">
+        <span class="panel__n">01</span>
+        <h3>Industrial</h3>
+        <p>Plantas, naves y bodegas. Acero inoxidable, herrería, electricidad e impermeabilización de losas, con mantenimiento pensado para que tu operación no pare.</p>
+        <ul class="chips"><li>Acero inoxidable</li><li>Herrería</li><li>Electricidad</li></ul>
+      </div>
+    </article>
+    <article class="panel" tabindex="0" aria-label="Comercial y hotelero">
+      <div class="panel__img"><img src="https://images.unsplash.com/photo-1565008447742-97f6f38c985c?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Grúas torre y edificios de cristal en construcción" loading="lazy" width="1600" height="1067"></div>
+      <div class="panel__ov"></div>
+      <div class="panel__body">
+        <span class="panel__n">02</span>
+        <h3>Comercial y hotelero</h3>
+        <p>Locales, oficinas y hoteles. Tablaroca, iluminación, minisplit, cámaras de seguridad y pintura para que tu espacio trabaje y se vea como tu marca.</p>
+        <ul class="chips"><li>Tablaroca</li><li>Minisplit</li><li>Cámaras</li></ul>
+      </div>
+    </article>
+    <article class="panel" tabindex="0" aria-label="Residencial">
+      <div class="panel__img"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Casa moderna iluminada al atardecer" loading="lazy" width="1600" height="1067"></div>
+      <div class="panel__ov"></div>
+      <div class="panel__body">
+        <span class="panel__n">03</span>
+        <h3>Residencial</h3>
+        <p>Casas y departamentos. Remodelación y diseño, carpintería, tapicería, fontanería y pintura, de la selección de materiales a la instalación.</p>
+        <ul class="chips"><li>Remodelación</li><li>Carpintería</li><li>Fontanería</li></ul>
+      </div>
+    </article>
+  </div>
+  <div class="wrap sect__cta reveal">
+    <a class="btn js-wa" data-msg="Hola FESEMEX, ya estoy listo para empezar mi proyecto." href="#contacto"><span>Estoy listo para empezar</span></a>
+  </div>
+</section>
+
+<!-- ============ S4 SERVICIOS ============ -->
+<section class="svc" id="servicios" aria-labelledby="svc-t">
+  <div class="svc__sticky">
+    <header class="wrap svc__head reveal">
+      <p class="eyebrow">01 — 08 / Especialidades</p>
+      <h2 id="svc-t" class="h2">Ocho oficios. <span class="gold">Un solo equipo.</span></h2>
+      <p class="lead">Los oficios que más nos piden, resueltos por el mismo equipo que te surte los materiales.</p>
+    </header>
+    <div class="svc__viewport" id="svcViewport">
+      <div class="svc__track" id="svcTrack">
+
+        <article class="scard io">
+          <span class="scard__num" aria-hidden="true">01</span>
+          <div class="scard__vis">
+            <img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Tuberías industriales sobre un muro de ladrillo" loading="lazy" width="1200" height="800">
+            <svg class="ico ico--badge" viewBox="0 0 64 64" aria-hidden="true"><path pathLength="1" d="M8 24h26a8 8 0 0 1 8 8v4"/><path pathLength="1" d="M8 18h12v12H8z"/><path pathLength="1" d="M42 36h-6"/><path class="drop" pathLength="1" d="M39 44c-3 4-4 6-4 8a4 4 0 0 0 8 0c0-2-1-4-4-8z"/></svg>
+          </div>
+          <h3>Fontanería <small>(plomería)</small></h3>
+          <p>Instalaciones hidráulicas y sanitarias, reparación de fugas y mantenimiento.</p>
+          <ul><li>Instalaciones hidráulicas</li><li>Instalaciones sanitarias</li><li>Reparación de fugas</li></ul>
+          <a class="scard__cta js-wa" data-msg="Hola FESEMEX, quiero cotizar Fontanería (plomería)." href="#contacto">Quiero cotizar esto →</a>
+        </article>
+
+        <article class="scard io">
+          <span class="scard__num" aria-hidden="true">02</span>
+          <div class="scard__vis">
+            <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Losa de concreto con varilla lista para impermeabilizar" loading="lazy" width="1200" height="800" style="object-position:50% 85%">
+            <svg class="ico ico--badge" viewBox="0 0 64 64" aria-hidden="true"><path pathLength="1" d="M8 40h48"/><path pathLength="1" d="M8 48h48"/><path class="drop d1" pathLength="1" d="M20 10c-3 4-4 6-4 8a4 4 0 0 0 8 0c0-2-1-4-4-8z"/><path class="drop d2" pathLength="1" d="M40 8c-3 4-4 6-4 8a4 4 0 0 0 8 0c0-2-1-4-4-8z"/></svg>
+          </div>
+          <h3>Impermeabilización</h3>
+          <p>Protege azoteas y losas contra filtraciones y humedad.</p>
+          <ul><li>Azoteas</li><li>Losas</li><li>Filtraciones y humedad</li></ul>
+          <a class="scard__cta js-wa" data-msg="Hola FESEMEX, quiero cotizar Impermeabilización." href="#contacto">Quiero cotizar esto →</a>
+        </article>
+
+        <article class="scard io">
+          <span class="scard__num" aria-hidden="true">03</span>
+          <div class="scard__vis">
+            <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Electricista trabajando en un tablero e instalación eléctrica" loading="lazy" width="1200" height="800">
+            <svg class="ico ico--badge ico--bolt" viewBox="0 0 64 64" aria-hidden="true"><path pathLength="1" d="M36 6 16 36h14l-4 22 22-32H34z"/></svg>
+          </div>
+          <h3>Electricidad e iluminación</h3>
+          <p>Diseño de plano eléctrico e iluminación, diseño de tubería interior y exterior, base de medición 110 y 127 V.</p>
+          <ul><li>Plano eléctrico e iluminación</li><li>Tubería interior y exterior</li><li>Base de medición 110 y 127 V</li></ul>
+          <a class="scard__cta js-wa" data-msg="Hola FESEMEX, quiero cotizar Electricidad e iluminación." href="#contacto">Quiero cotizar esto →</a>
+        </article>
+
+        <article class="scard io">
+          <span class="scard__num" aria-hidden="true">04</span>
+          <div class="scard__vis scard__vis--svg">
+            <svg viewBox="0 0 320 200" class="scene" role="img" aria-label="Plafón hexagonal de tablaroca con luz LED cálida">
+              <defs><radialGradient id="led" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFE9A0" stop-opacity=".95"/><stop offset="1" stop-color="#FFC21A" stop-opacity="0"/></radialGradient></defs>
+              <g class="scene__ceil" fill="none" stroke="#FFC21A" stroke-width="1.4">
+                <path pathLength="1" d="M20 20h280M20 60h280M20 100h280"/>
+                <path pathLength="1" d="M160 40l38 22v44l-38 22-38-22V62z"/>
+                <path pathLength="1" d="M160 62l19 11v22l-19 11-19-11V73z"/>
+              </g>
+              <circle class="scene__led" cx="160" cy="84" r="64" fill="url(#led)"/>
+              <circle cx="160" cy="84" r="6" fill="#FFE9A0"/>
+              <path d="M20 160h280" stroke="rgba(255,255,255,.2)" stroke-dasharray="4 6"/>
+              <text x="20" y="184" fill="#B8B3A7" font-family="IBM Plex Mono,monospace" font-size="10" letter-spacing="2">PLAFÓN · ILUMINACIÓN INTEGRADA</text>
+            </svg>
+          </div>
+          <h3>Tablaroca <small>(drywall)</small></h3>
+          <p>Muros, plafones y diseños con iluminación integrada.</p>
+          <ul><li>Muros</li><li>Plafones</li><li>Iluminación integrada</li></ul>
+          <a class="scard__cta js-wa" data-msg="Hola FESEMEX, quiero cotizar Tablaroca (drywall)." href="#contacto">Quiero cotizar esto →</a>
+        </article>
+
+        <article class="scard io">
+          <span class="scard__num" aria-hidden="true">05</span>
+          <div class="scard__vis">
+            <img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Rodillo y brocha pintando una pared interior" loading="lazy" width="1200" height="800">
+            <svg class="ico ico--badge ico--roller" viewBox="0 0 64 64" aria-hidden="true"><path pathLength="1" d="M10 12h38v14H10z"/><path pathLength="1" d="M48 19h8v14H32v8"/><path pathLength="1" d="M28 41h8v14h-8z"/></svg>
+          </div>
+          <h3>Pintura</h3>
+          <p>Interiores y exteriores, desde la selección de colores y materiales.</p>
+          <ul><li>Interiores</li><li>Exteriores</li><li>Selección de colores y materiales</li></ul>
+          <a class="scard__cta js-wa" data-msg="Hola FESEMEX, quiero cotizar Pintura." href="#contacto">Quiero cotizar esto →</a>
+        </article>
+
+        <article class="scard io">
+          <span class="scard__num" aria-hidden="true">06</span>
+          <div class="scard__vis scard__vis--svg">
+            <svg viewBox="0 0 320 200" class="scene" role="img" aria-label="Equipo minisplit con copo de nieve y flujo de aire">
+              <rect pathLength="1" x="50" y="40" width="220" height="62" rx="12" fill="rgba(255,255,255,.05)" stroke="#FFC21A" stroke-width="1.4"/>
+              <path pathLength="1" d="M66 88h188" stroke="#FFC21A" stroke-width="1.4"/>
+              <g class="scene__flake" transform="translate(160 150)" stroke="#FFE9A0" stroke-width="1.6" stroke-linecap="round" fill="none"><path d="M0-18v36M-16-9l32 18M-16 9l32-18"/><path d="M-4-14l4 4 4-4M-4 14l4-4 4 4"/></g>
+              <g class="scene__air" stroke="rgba(255,233,160,.55)" stroke-width="1.4" fill="none" stroke-linecap="round"><path d="M80 112c20 14 20 30 0 44"/><path d="M240 112c-20 14-20 30 0 44"/><path d="M120 112c14 14 10 28 0 40"/><path d="M200 112c-14 14-10 28 0 40"/></g>
+              <text x="20" y="190" fill="#B8B3A7" font-family="IBM Plex Mono,monospace" font-size="10" letter-spacing="2">MINISPLIT · INSTALACIÓN Y MANTENIMIENTO</text>
+            </svg>
+          </div>
+          <h3>Minisplit</h3>
+          <p>Instalación y mantenimiento de minisplit.</p>
+          <ul><li>Instalación</li><li>Mantenimiento</li><li>Para casa, negocio o planta</li></ul>
+          <a class="scard__cta js-wa" data-msg="Hola FESEMEX, quiero cotizar Minisplit." href="#contacto">Quiero cotizar esto →</a>
+        </article>
+
+        <article class="scard io">
+          <span class="scard__num" aria-hidden="true">07</span>
+          <div class="scard__vis scard__vis--svg">
+            <svg viewBox="0 0 320 200" class="scene" role="img" aria-label="Viga I de acero inoxidable con destello cromado">
+              <defs>
+                <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#DDE1E8"/><stop offset="1" stop-color="#8B93A1"/></linearGradient>
+                <clipPath id="beamClip"><path d="M60 50h200v24h-84v52h84v24H60v-24h84V74H60z"/></clipPath>
+              </defs>
+              <path d="M60 50h200v24h-84v52h84v24H60v-24h84V74H60z" fill="url(#steel)" opacity=".92"/>
+              <g clip-path="url(#beamClip)"><rect class="scene__glint" x="-80" y="30" width="46" height="160" fill="#fff" opacity=".85" transform="skewX(-20)"/></g>
+              <text x="20" y="190" fill="#B8B3A7" font-family="IBM Plex Mono,monospace" font-size="10" letter-spacing="2">ACERO INOXIDABLE · A LA MEDIDA</text>
+            </svg>
+          </div>
+          <h3>Acero inoxidable</h3>
+          <p>Fabricación e instalación en acero inoxidable.</p>
+          <ul><li>Fabricación</li><li>Instalación</li><li>A la medida</li></ul>
+          <a class="scard__cta js-wa" data-msg="Hola FESEMEX, quiero cotizar Acero inoxidable." href="#contacto">Quiero cotizar esto →</a>
+        </article>
+
+        <article class="scard io">
+          <span class="scard__num" aria-hidden="true">08</span>
+          <div class="scard__vis scard__vis--svg">
+            <svg viewBox="0 0 320 200" class="scene" role="img" aria-label="Careta de soldador con chispas">
+              <path pathLength="1" d="M100 150V86a60 60 0 0 1 120 0v64l-20 14h-80z" fill="rgba(255,255,255,.05)" stroke="#FFC21A" stroke-width="1.6"/>
+              <path pathLength="1" d="M122 92h76v26h-76z" fill="#070707" stroke="#FFE9A0" stroke-width="1.2"/>
+              <g class="scene__sp" fill="#FFC21A"><circle cx="232" cy="110" r="2.4"/><circle cx="246" cy="96" r="2"/><circle cx="256" cy="120" r="2.6"/><circle cx="240" cy="132" r="1.8"/><circle cx="264" cy="102" r="1.6"/><circle cx="226" cy="90" r="1.8"/></g>
+              <text x="20" y="190" fill="#B8B3A7" font-family="IBM Plex Mono,monospace" font-size="10" letter-spacing="2">HERRERÍA · PORTONES, REJAS, BARANDALES</text>
+            </svg>
+          </div>
+          <h3>Herrería</h3>
+          <p>Portones, rejas, barandales y estructuras a la medida.</p>
+          <ul><li>Portones y rejas</li><li>Barandales</li><li>Estructuras a la medida</li></ul>
+          <a class="scard__cta js-wa" data-msg="Hola FESEMEX, quiero cotizar Herrería." href="#contacto">Quiero cotizar esto →</a>
+        </article>
+
+        <article class="scard scard--end io">
+          <span class="scard__num" aria-hidden="true">+</span>
+          <h3>¿No ves el tuyo? <span class="gold">Cuéntanos qué necesitas.</span></h3>
+          <p>Además de estos ocho oficios tenemos más servicios y una ferretería completa. Platícanos tu idea y la aterrizamos.</p>
+          <a class="btn js-wa" data-msg="Hola FESEMEX, necesito algo que no vi en su lista. ¿Platicamos?" href="#contacto"><span>Clic aquí y platicamos</span></a>
+        </article>
+      </div>
+    </div>
+    <div class="svc__bar" aria-hidden="true"><i id="svcBar"></i></div>
+  </div>
+</section>
+
+<!-- ============ S5 EXTRAS · ANILLO 3D ============ -->
+<section class="extras" id="extras" aria-labelledby="extras-t">
+  <div class="extras__halo" aria-hidden="true"></div>
+  <div class="wrap extras__head reveal">
+    <p class="eyebrow">Y también…</p>
+    <h2 id="extras-t" class="h2">Y todo lo demás que <span class="gold">tu obra pide.</span></h2>
+    <p class="lead">Del mueble al letrero, de las cámaras a la papelería: lo resolvemos bajo el mismo techo.</p>
+  </div>
+  <div class="stage" id="stage">
+    <div class="ring" id="ring">
+      <div class="face" style="--i:0"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 26 22 8l4 4L8 30zM20 10l4 4"/></svg><span>Carpintería</span></div>
+      <div class="face" style="--i:1"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 14a6 6 0 0 1 20 0v8H6zM4 22h24v4H4zM8 26v3M24 26v3"/></svg><span>Tapicería</span></div>
+      <div class="face" style="--i:2"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 10h18v10H4zM22 13l6-3v10l-6-3M12 20v6M8 26h8"/></svg><span>Cámaras de seguridad</span></div>
+      <div class="face" style="--i:3"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 28V12l12-8 12 8v16zM12 28v-9h8v9"/></svg><span>Remodelación y diseño</span></div>
+      <div class="face" style="--i:4"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11 22a8 8 0 1 1 10 0v4H11zM12 29h8M16 1v2M4 8l2 1M28 8l-2 1"/></svg><span>Iluminación</span></div>
+      <div class="face" style="--i:5"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 12V4h16v8M4 12h24v12H4zM8 20h16v8H8z"/></svg><span>Servicios de imprenta</span></div>
+      <div class="face" style="--i:6"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 10h24M6 10v14M26 10v14M2 24h28M12 10v14M20 10v14"/></svg><span>Serigrafía</span></div>
+      <div class="face" style="--i:7"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 4h16v24H8zM12 10h8M12 15h8M12 20h5"/></svg><span>Papelería para oficina</span></div>
+      <div class="face" style="--i:8"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M10 12c0-4 12-4 12 0v8c0 4-12 4-12 0zM4 10l6 3M28 10l-6 3M4 22l6-3M28 22l-6-3M16 4v4"/></svg><span>Fumigación</span></div>
+      <div class="face" style="--i:9"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M20 4a7 7 0 0 0-6 10L4 24l4 4 10-10a7 7 0 0 0 10-6l-5 3-3-3 3-5z"/></svg><span>Servicios de mantenimiento</span></div>
+    </div>
+  </div>
+  <div class="wrap extras__cta reveal">
+    <a class="btn js-wa" data-msg="Hola FESEMEX, quiero hablar de mi proyecto." href="#contacto"><span>Quiero hablar de mi proyecto</span></a>
+  </div>
+</section>
+
+<!-- ============ S6 FERRETERÍA ============ -->
+<section class="ferr" id="ferreteria" aria-labelledby="ferr-t">
+  <svg class="ferr__edge" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0h1200v8l-20 0-20 32-20-32-20 32-20-32-20 32-20-32-20 32-20-32-20 32-20-32H0z" fill="#070707" opacity="0"/><path d="M0 0h1200v14c-100 0-100 26-200 26s-100-26-200-26-100 26-200 26-100-26-200-26-100 26-200 26S100 14 0 14z" fill="#070707"/></svg>
+  <div class="wrap ferr__grid">
+    <div class="ferr__left">
+      <p class="eyebrow eyebrow--dark">Ferretería FESEMEX</p>
+      <h2 id="ferr-t" class="h2 h2--dark">Más de 10,000 productos. <span>Tu pedido, directo por WhatsApp.</span></h2>
+      <p class="ferr__count"><b class="roller io" data-v="10000" data-suf="+" aria-label="Más de 10,000">10,000+</b></p>
+      <p class="ferr__p">Tornillos, herramienta, material eléctrico y de plomería, pintura, papelería de oficina y más. Mándanos tu lista y te respondemos por WhatsApp.</p>
+    </div>
+    <div class="ferr__right">
+      <div class="pegs io" aria-hidden="true">
+        <div class="peg" style="--s:3.4s;--dl:0s"><svg class="tool" viewBox="0 0 60 120"><path d="M30 0v14"/><rect x="14" y="14" width="32" height="18" rx="3"/><path d="M30 32v78"/><path d="M24 110h12"/></svg></div>
+        <div class="peg" style="--s:4.2s;--dl:.15s"><svg class="tool" viewBox="0 0 60 120"><path d="M30 0v10"/><path d="M18 10h24l-4 22H22zM30 32v18"/><circle cx="30" cy="66" r="14"/><path d="M30 80v30"/></svg></div>
+        <div class="peg" style="--s:3.8s;--dl:.3s"><svg class="tool" viewBox="0 0 60 120"><path d="M30 0v10"/><rect x="10" y="10" width="40" height="26" rx="6"/><path d="M50 18h8M24 36v42h12V36M24 78l-4 30h20l-4-30"/></svg></div>
+        <div class="peg" style="--s:4.6s;--dl:.45s"><svg class="tool" viewBox="0 0 60 120"><path d="M30 0v10"/><rect x="8" y="10" width="44" height="44" rx="10"/><circle cx="30" cy="32" r="12"/><path d="M30 54v16M24 70h12"/></svg></div>
+      </div>
+      <form class="order reveal" id="orderForm" novalidate>
+        <h3>Arma tu pedido</h3>
+        <fieldset>
+          <legend>¿Qué buscas?</legend>
+          <div class="order__chips">
+            <button type="button" class="ochip" aria-pressed="false">Plomería</button>
+            <button type="button" class="ochip" aria-pressed="false">Electricidad e iluminación</button>
+            <button type="button" class="ochip" aria-pressed="false">Pintura</button>
+            <button type="button" class="ochip" aria-pressed="false">Herramienta</button>
+            <button type="button" class="ochip" aria-pressed="false">Tablaroca</button>
+            <button type="button" class="ochip" aria-pressed="false">Herrería</button>
+            <button type="button" class="ochip" aria-pressed="false">Papelería de oficina</button>
+            <button type="button" class="ochip" aria-pressed="false">Seguridad</button>
+          </div>
+        </fieldset>
+        <label class="fld"><span>Escribe tu lista</span><textarea id="oList" rows="4" placeholder="Ej.: 10 m de tubo, 3 llaves, 2 botes de pintura…"></textarea></label>
+        <label class="fld"><span>Tu nombre</span><input id="oName" type="text" autocomplete="name" placeholder="¿Cómo te llamamos?"></label>
+        <p class="form__msg" id="oMsg" role="status" aria-live="polite"></p>
+        <button class="btn btn--block" type="submit"><span>Quiero hacer mi pedido</span></button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S7 PROCESO ============ -->
+<section class="proc" id="proceso" aria-labelledby="proc-t">
+  <div class="proc__grid" aria-hidden="true"></div>
+  <span class="cota cota--a" aria-hidden="true">← PLANO · REV. A →</span>
+  <span class="cota cota--b" aria-hidden="true">← OBRA →</span>
+  <div class="wrap proc__head reveal">
+    <p class="eyebrow">Cómo trabajamos</p>
+    <h2 id="proc-t" class="h2">De plano a <span class="gold">llave en mano.</span></h2>
+  </div>
+  <div class="wrap proc__wrap">
+    <figure class="proc__photo" aria-hidden="false">
+      <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Persona dibujando un plano con regla sobre la mesa" loading="lazy" width="1200" height="1500">
+    </figure>
+    <div class="proc__body" id="procBody">
+      <div class="proc__line" aria-hidden="true">
+        <svg viewBox="0 0 100 1000" preserveAspectRatio="none">
+          <path class="proc__base" d="M50 0C50 80 20 120 20 200S80 320 80 400 20 520 20 600 80 720 80 800 50 900 50 1000" vector-effect="non-scaling-stroke"/>
+          <path class="proc__draw" id="procPath" pathLength="1" d="M50 0C50 80 20 120 20 200S80 320 80 400 20 520 20 600 80 720 80 800 50 900 50 1000" vector-effect="non-scaling-stroke"/>
+        </svg>
+        <span class="helmet" id="helmet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16a9 9 0 0 1 18 0v2H3zM9 7v6M15 7v6M2 20h20"/></svg></span>
+      </div>
+      <ol class="steps">
+        <li class="step" data-side="l"><span class="step__n">01</span><div><h3>Platicamos tu obra</h3><p>Cuéntanos qué necesitas por WhatsApp o visítanos en Jesús María.</p></div></li>
+        <li class="step" data-side="r"><span class="step__n">02</span><div><h3>Diseñamos el plan</h3><p>Plano, materiales y colores en una propuesta clara.</p></div></li>
+        <li class="step" data-side="l"><span class="step__n">03</span><div><h3>Surtimos desde nuestra ferretería</h3><p>Los materiales salen de casa.</p></div></li>
+        <li class="step" data-side="r"><span class="step__n">04</span><div><h3>Ejecutamos con cuidado</h3><p>Especialistas por oficio, un solo responsable.</p></div></li>
+        <li class="step" data-side="l"><span class="step__n">05</span><div><h3>Entregamos y seguimos contigo</h3><p>Mantenimiento cuando lo necesites.</p></div></li>
+      </ol>
+    </div>
+  </div>
+  <div class="wrap proc__cta reveal">
+    <a class="btn js-wa" data-msg="Hola FESEMEX, quiero que revisen mi obra." href="#contacto"><span>Quiero que revisen mi obra</span></a>
+  </div>
+</section>
+
+<!-- ============ S8 PLANO → OBRA ============ -->
+<section class="proj" id="proyectos" aria-labelledby="proj-t">
+  <div class="wrap">
+    <header class="proj__head reveal">
+      <p class="eyebrow">Del plano a la obra</p>
+      <h2 id="proj-t" class="h2">Lo que imaginas, <span class="gold">construido.</span></h2>
+      <p class="lead">Remodelación y diseño: de la selección de colores y materiales a los planos y la instalación de muebles y decoración.</p>
+    </header>
+    <div class="cmp reveal" id="cmp" style="--x:50%">
+      <img class="cmp__base" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Casa moderna terminada e iluminada al atardecer" loading="lazy" width="1600" height="1067">
+      <div class="cmp__top" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="" loading="lazy" width="1600" height="1067">
+        <div class="cmp__tint"></div>
+        <div class="cmp__grid"></div>
+        <svg class="cmp__cotas" viewBox="0 0 400 250" preserveAspectRatio="none"><g fill="none" stroke="#fff" stroke-width="1" vector-effect="non-scaling-stroke"><path d="M30 30h340M30 24v12M370 24v12"/><path d="M24 40v170M18 40h12M18 210h12"/></g><text x="150" y="22" fill="#fff" font-family="IBM Plex Mono,monospace" font-size="9" letter-spacing="2">VISTA FRONTAL</text><text x="240" y="236" fill="#fff" font-family="IBM Plex Mono,monospace" font-size="9" letter-spacing="2">PLANO · REV. A</text></svg>
+      </div>
+      <span class="cmp__lab cmp__lab--l">Plano</span>
+      <span class="cmp__lab cmp__lab--r">Obra terminada</span>
+      <div class="cmp__handle" aria-hidden="true"><span>‹ ›</span></div>
+      <input class="cmp__range" id="cmpRange" type="range" min="0" max="100" value="50" aria-label="Comparar plano y obra terminada">
+    </div>
+    <ul class="chips chips--lg reveal">
+      <li>Plafones de tablaroca con iluminación</li><li>Albercas</li><li>Closets y carpintería</li><li>Escaleras y barandales</li><li>Azoteas impermeabilizadas</li>
+    </ul>
+    <div class="proj__cta reveal"><a class="btn js-wa" data-msg="Hola FESEMEX, quiero transformar mi espacio." href="#contacto"><span>Quiero transformar mi espacio</span></a></div>
+  </div>
+</section>
+
+<!-- ============ S9 BENTO ============ -->
+<section class="why" id="porque" aria-labelledby="why-t">
+  <div class="wrap">
+    <header class="why__head reveal">
+      <p class="eyebrow">Por qué FESEMEX</p>
+      <h2 id="why-t" class="h2">Todo en <span class="gold">un solo lugar.</span></h2>
+    </header>
+    <div class="bento">
+      <article class="tile tile--a reveal">
+        <h3>Un solo equipo, 18 servicios</h3>
+        <p>Un responsable, menos vueltas y una obra coordinada de principio a fin.</p>
+        <div class="stackchips" aria-hidden="true"><span>Fontanería</span><span>Electricidad</span><span>Tablaroca</span><span>Pintura</span><span>Herrería</span></div>
+      </article>
+      <article class="tile tile--b reveal" style="--d:.08s"><h3>Ferretería propia con +10,000 productos activos</h3><p>Los materiales salen de casa.</p></article>
+      <article class="tile tile--c reveal" style="--d:.12s"><h3>Diseño · Fabricación · Instalación</h3></article>
+      <article class="tile tile--d reveal" style="--d:.16s"><h3>Industrial, comercial, hotelero y residencial</h3></article>
+      <article class="tile tile--e reveal" style="--d:.2s"><h3>Hecho en Aguascalientes</h3></article>
+      <article class="tile tile--f reveal"><blockquote>«Confianza en un solo lugar.»</blockquote><p>Soluciones integrales para satisfacer las necesidades de nuestros clientes.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S10 MISIÓN Y VISIÓN ============ -->
+<section class="mv" id="mision" aria-labelledby="mv-t">
+  <div class="wrap">
+    <h2 id="mv-t" class="h2 mv__t reveal">Hacia dónde <span class="gold">vamos.</span></h2>
+    <div class="mv__stack">
+      <article class="mv__card" id="mvA"><div class="mv__in">
+        <span class="mv__big" aria-hidden="true">M</span>
+        <h3>Misión</h3>
+        <p>Ser una empresa referente en el diseño, fabricación e instalación de soluciones en multiservicios para los sectores residencial, comercial, hotelero e industrial, reconocida por la calidad de sus servicios, el valor agregado de sus soluciones y el cumplimiento de los más altos estándares en cada proyecto en el estado de Aguascalientes.</p>
+      </div></article>
+      <article class="mv__card mv__card--b" id="mvB"><div class="mv__in">
+        <span class="mv__big" aria-hidden="true">V</span>
+        <h3>Visión</h3>
+        <p>Ser reconocidos como líderes en el mercado de servicios integrales, ofreciendo soluciones innovadoras y personalizadas para satisfacer las necesidades cambiantes de nuestros clientes, expandiendo nuestra presencia a nivel nacional y siendo un empleador de elección para los profesionales más talentosos y comprometidos.</p>
+      </div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S11 UBICACIÓN ============ -->
+<section class="loc" id="ubicacion" aria-labelledby="loc-t">
+  <div class="wrap loc__grid">
+    <div class="map io" role="img" aria-label="Mapa estilizado de la ubicación de Grupo FESEMEX en Jesús María, Aguascalientes">
+      <svg viewBox="0 0 400 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="400" height="320" fill="#EAE4D5"/>
+        <g stroke="rgba(18,18,20,.08)" stroke-width="1"><path d="M0 40h400M0 80h400M0 120h400M0 160h400M0 200h400M0 240h400M0 280h400M40 0v320M80 0v320M120 0v320M160 0v320M200 0v320M240 0v320M280 0v320M320 0v320M360 0v320"/></g>
+        <g fill="none" stroke="#121214" stroke-width="3" stroke-linecap="round" opacity=".75"><path pathLength="1" class="street" d="M-10 220C80 210 140 170 220 160S340 120 410 90"/><path pathLength="1" class="street" d="M60 330C80 260 130 220 160 170S190 60 210 -10"/><path pathLength="1" class="street" d="M-10 90C60 110 120 120 190 130"/><path pathLength="1" class="street" d="M250 330C260 260 300 220 330 190S380 160 410 150"/></g>
+        <g class="map__radar" transform="translate(205 160)" fill="none" stroke="#E39A00" stroke-width="2"><circle r="14"/><circle r="14"/><circle r="14"/></g>
+      </svg>
+      <div class="map__pin"><svg viewBox="0 0 40 52" width="40" height="52" aria-hidden="true"><path d="M20 0C9 0 0 9 0 20c0 15 20 32 20 32s20-17 20-32C40 9 31 0 20 0z" fill="#FFC21A" stroke="#070707" stroke-width="2"/><circle cx="20" cy="20" r="7" fill="#070707"/></svg></div>
+    </div>
+    <div class="loc__card reveal">
+      <p class="eyebrow eyebrow--dark">Visítanos</p>
+      <h2 id="loc-t" class="h2 h2--dark">Estamos en <span>Jesús María.</span></h2>
+      <address>
+        <p><b>Dirección</b>Av. Paseo de los Chicahuales 412-A, Col. Deportiva, Jesús María, Aguascalientes</p>
+        <p><b>Correo</b><a href="mailto:grupofesemex@gmail.com">grupofesemex@gmail.com</a></p>
+        <p><b>Teléfono</b><a href="tel:+524492584106">449 258 4106</a></p>
+        <p><b>Horarios</b>Consúltalos por WhatsApp</p>
+      </address>
+      <div class="loc__cta">
+        <a class="btn btn--dark" href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Paseo+de+los+Chicahuales+412-A+Jes%C3%BAs+Mar%C3%ADa+Aguascalientes" target="_blank" rel="noopener"><span>Cómo llegar</span></a>
+        <a class="btn btn--ghost-dark js-wa" data-msg="Hola FESEMEX, quiero información para visitarlos." href="#contacto"><span>Escríbenos ahora</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S12 CONTACTO ============ -->
+<section class="contact" id="contacto" aria-labelledby="contact-t">
+  <canvas id="sparks2" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <h2 id="contact-t" class="contact__h" id="contactH"><span id="contactFill">Hablemos de tu obra.</span></h2>
+    <div class="contact__grid">
+      <div class="contact__info reveal">
+        <p class="lead">Cuéntanos qué necesitas y te respondemos por WhatsApp con una propuesta clara.</p>
+        <ul class="cinfo">
+          <li><a class="mag js-wa" data-msg="Hola FESEMEX, quiero cotizar una obra o servicio." href="tel:+524492584106"><small>WhatsApp</small>449 258 4106</a></li>
+          <li><a class="mag" href="mailto:grupofesemex@gmail.com"><small>Correo</small>grupofesemex@gmail.com</a></li>
+          <li><div class="mag"><small>Dirección</small>Av. Paseo de los Chicahuales 412-A, Col. Deportiva, Jesús María, Aguascalientes</div></li>
+        </ul>
+      </div>
+      <form class="cform reveal" id="contactForm" novalidate>
+        <label class="fld"><span>Nombre*</span><input id="cName" type="text" required autocomplete="name" placeholder="Tu nombre"></label>
+        <label class="fld"><span>Teléfono</span><input id="cTel" type="tel" autocomplete="tel" placeholder="Tu número de contacto"></label>
+        <label class="fld"><span>Es para…</span>
+          <select id="cFor"><option>Mi casa</option><option>Mi negocio</option><option>Mi industria</option><option>Hotel</option></select>
+        </label>
+        <label class="fld"><span>Servicio</span>
+          <select id="cSvc">
+            <option>Ferretería</option><option>Fontanería (plomería)</option><option>Impermeabilización</option><option>Electricidad e iluminación</option><option>Tablaroca (drywall)</option><option>Pintura</option><option>Minisplit</option><option>Acero inoxidable</option><option>Herrería</option><option>Remodelación y diseño</option><option>Carpintería</option><option>Tapicería</option><option>Cámaras de seguridad</option><option>Servicios de imprenta</option><option>Serigrafía</option><option>Papelería para oficina</option><option>Fumigación</option><option>Servicios de mantenimiento</option>
+          </select>
+        </label>
+        <label class="fld"><span>Cuéntanos tu proyecto</span><textarea id="cMsg" rows="4" placeholder="¿Qué necesitas y para cuándo?"></textarea></label>
+        <p class="form__msg" id="cStatus" role="status" aria-live="polite"></p>
+        <button class="btn btn--block" type="submit"><span>Mándenme mi cotización</span></button>
+        <p class="form__micro">Te respondemos por WhatsApp.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot">
+  <div class="foot__word" id="footWord" aria-hidden="true">FESEMEX</div>
+  <div class="wrap foot__grid">
+    <div class="foot__brand">
+      <img src="assets/logo.png" alt="Logotipo de Grupo FESEMEX" width="64" height="64" loading="lazy">
+      <p><b>Grupo FESEMEX</b><br>Confianza en un solo lugar.</p>
+    </div>
+    <nav aria-label="Pie de página" class="foot__nav">
+      <a href="#sectores">Sectores</a><a href="#servicios">Servicios</a><a href="#ferreteria">Ferretería</a><a href="#proceso">Proceso</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a>
+    </nav>
+    <div class="foot__data">
+      <p>Av. Paseo de los Chicahuales 412-A, Col. Deportiva, Jesús María, Aguascalientes</p>
+      <p><a href="tel:+524492584106">449 258 4106</a> · <a href="mailto:grupofesemex@gmail.com">grupofesemex@gmail.com</a></p>
+      <a class="js-wa foot__wa" data-msg="Hola FESEMEX, quiero platicar con ustedes." href="#contacto">Clic aquí y platicamos →</a>
+    </div>
+  </div>
+  <p class="wrap foot__legal">© 2026 Grupo FESEMEX · Imágenes ilustrativas: Unsplash</p>
+</footer>
+</div>
+
+<!-- ============ WHATSAPP FLOTANTE ============ -->
+<div class="wafloat" id="waFloat">
+  <span class="wafloat__tip" id="waTip">¿Cotizamos tu obra?</span>
+  <a class="wafloat__btn js-wa" data-msg="Hola FESEMEX, quiero cotizar una obra o servicio." href="#contacto" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.8-.1 1.4Z"/></svg>
+  </a>
+</div>
+
+</body>
+</html>
